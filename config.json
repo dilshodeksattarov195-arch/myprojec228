@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicesalculate",
+        "uuid": 1809636,
+        "checksum": "q36ji"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
